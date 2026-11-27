@@ -1,0 +1,44 @@
+
+# Android Studio
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+**/build/
+
+# Kotlin
+.kotlin/
+
+# Local SDK configuration
+local.properties
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Private keys
+*.pem
+*.key
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Debug and log files
+*.log
+hs_err_pid*

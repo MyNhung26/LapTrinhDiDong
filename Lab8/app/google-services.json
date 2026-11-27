@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "72880444341",
+    "firebase_url": "https://mn26-6bb30-default-rtdb.firebaseio.com",
+    "project_id": "mn26-6bb30",
+    "storage_bucket": "mn26-6bb30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72880444341:android:9f313eae00efd413a43ffc",
+        "android_client_info": {
+          "package_name": "com.example.lab7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6fNbsifM1ZRdSpBB-8feaTIYtrkxQ8LQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72880444341:android:0d2f13d1bdae6acca43ffc",
+        "android_client_info": {
+          "package_name": "com.example.lab8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6fNbsifM1ZRdSpBB-8feaTIYtrkxQ8LQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
